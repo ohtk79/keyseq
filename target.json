@@ -1,0 +1,18 @@
+{
+    "include": [
+        {
+            "keyboard": "keyseq44tb2",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=-DINIT_EE_HANDS_LEFT",
+            "name": "keyseq44tb2_vial_left"
+        },
+        {
+            "keyboard": "keyseq44tb2",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=-DINIT_EE_HANDS_RIGHT",
+            "name": "keyseq44tb2_vial_right"
+        }
+    ]
+}
